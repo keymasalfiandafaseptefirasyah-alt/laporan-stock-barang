@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="96" cy="96" r="145" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="448" cy="448" r="135" fill="#ffffff" fill-opacity="0.09"/>
+  <rect x="86" y="86" width="340" height="340" rx="46" fill="#ffffff"/>
+  <rect x="134" y="122" width="144" height="24" rx="12" fill="#1e40af"/>
+  <rect x="296" y="122" width="82" height="24" rx="12" fill="#10b981"/>
+  <polygon points="144,218 256,162 368,218 256,274" fill="#fde047"/>
+  <polygon points="144,218 256,274 256,378 144,322" fill="#f59e0b"/>
+  <polygon points="368,218 256,274 256,378 368,322" fill="#d97706"/>
+  <polygon points="232,174 278,197 278,263 232,240" fill="#fffbeb" fill-opacity="0.88"/>
+  <polyline points="144,218 256,274 368,218" fill="none" stroke="#b45309" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="256" y1="274" x2="256" y2="378" stroke="#b45309" stroke-width="6"/>
+  <circle cx="342" cy="340" r="46" fill="#16a34a" stroke="#ffffff" stroke-width="10"/>
+  <polyline points="320,340 336,356 364,325" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
